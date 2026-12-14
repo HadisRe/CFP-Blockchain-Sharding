@@ -10,11 +10,11 @@ CFP replaces a small number of validators in every shard committee at each block
 core/         transactions, blocks, chain
 sharding/     validators, shards, network
 cfp/
-  fluidity.py     committee rotation (Eq. 14) and the sampling rule of Alg. 3
+  fluidity.py     committee rotation (Eq. 16) and the sampling rule of Alg. 3
   attack.py       capture experiments: static, epoch, alpha-ECFR, CFP; controller scenarios
-  cfi.py          CFI (Eq. 16) and the bounded rotation controller (Alg. 4)
+  cfi.py          CFI (Eq. 18) and the bounded rotation controller (Alg. 4)
   cross_shard.py  discrete-event simulation of the certified commit (Alg. 5) and a timeout 2PC baseline
-  analysis.py     closed forms of Section V (Eqs. 31-39)
+  analysis.py     closed forms of Section V (Eqs. 36-45)
   placement.py    account placement (Alg. 1) with hash, Tangram (jump hash), CLPA and Metis baselines
   throughput.py   throughput/latency model for relay, Atomix, RapidChain, broker and CFP commit
   messages.py     per-block message and byte accounting
