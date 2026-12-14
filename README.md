@@ -22,7 +22,6 @@ cfp/
 eval_revision.py          runs all experiments of Section VI, writes revision_results/*.csv
 make_revision_figures.py  draws the figures from the CSV files
 verify_formulas.py        compares the Section V formulas with simulation
-tests/                    functional tests
 data/                     place the Ethereum transfer trace here (see below)
 ```
 
@@ -36,7 +35,7 @@ python eval_revision.py fig6 fig7_12    # selected experiments only
 python make_revision_figures.py
 ```
 
-Add `--quick` for a short run with fewer seeds and blocks. Each test in `tests/` can be run directly, e.g. `python tests/test_phase1.py`.
+Add `--quick` for a short run with fewer seeds and blocks.
 
 ## Figures in the paper
 
@@ -59,10 +58,10 @@ Results are written to `revision_results/` and figures to `revision_results/figu
 
 ## Data
 
-The placement and throughput experiments use `selectedTxs_300K.csv`, 300,000 Ethereum transfers distributed with BlockEmulator under the MIT licence (see `data/BlockEmulator_LICENSE`). Download it into `data/`:
+The placement and throughput experiments use `selectedTxs_300K.csv`, 300,000 Ethereum transfers distributed with BlockEmulator under the MIT licence. Download it into `data/`:
 
 ```
-curl -L -o data/selectedTxs_300K.csv https://raw.githubusercontent.com/HuangLab-SYSU/block-emulator/main/selectedTxs_300K.csv
+curl -L --create-dirs -o data/selectedTxs_300K.csv https://raw.githubusercontent.com/HuangLab-SYSU/block-emulator/main/selectedTxs_300K.csv
 ```
 
 Placement plans use the first 150,000 transfers and are evaluated on the remaining 150,000.
