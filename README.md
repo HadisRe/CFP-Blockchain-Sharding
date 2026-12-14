@@ -35,26 +35,7 @@ python eval_revision.py fig6 fig7_12    # selected experiments only
 python make_revision_figures.py
 ```
 
-Add `--quick` for a short run with fewer seeds and blocks.
-
-## Figures in the paper
-
-Results are written to `revision_results/` and figures to `revision_results/figures/`.
-
-| Paper figure | File in revision_results/figures |
-|---|---|
-| Fig. 3  | fig3_cumulative_refresh |
-| Fig. 4  | fig4_rho_sensitivity |
-| Fig. 5  | fig5_cfi_values |
-| Fig. 6  | fig6_capture_rate |
-| Fig. 7  | fig7_capture_duration |
-| Fig. 8  | fig8_controller_response |
-| Fig. 9  | fig9_performance |
-| Fig. 10 | fig10_placement |
-| Fig. 11 | fig11_shards |
-| Fig. 12 | fig12_comparison |
-| Fig. 13 | fig13_stress_timeline |
-| Fig. 14 | fig14_profile |
+Add `--quick` for a short run with fewer seeds and blocks. Results are written to `revision_results/` and figures to `revision_results/figures/`.
 
 ## Data
 
